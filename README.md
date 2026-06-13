@@ -38,9 +38,9 @@ file_path = r"C:\Path\To\Your\Data_Folder"
 **4. Run the Application**
 Navigate to your project directory in the terminal and launch the Streamlit dashboard:
 ```bash
-streamlit run app.py
+streamlit run sales_demo_2.py
 or
-python -m streamlit run app.py
+python -m streamlit run sales_demo_2.py
 
 
 ```
